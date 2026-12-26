@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What is photosynthesis?",
+    "ground_truth": "Photosynthesis is the process by which plants convert light energy into chemical energy."
+  },
+  {
+    "question": "What are the main stages of photosynthesis?",
+    "ground_truth": "The main stages are the light-dependent reactions and the Calvin cycle."
+  }
+]
